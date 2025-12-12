@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>My First JavaScript</h1>
+
+<section>
+  <!-- Day Output -->
+  <p id="demo"></p>
+
+  <!-- Number Inputs -->
+  <input type="number" id="num1" placeholder="Enter first number">
+  <input type="number" id="num2" placeholder="Enter second number">
+
+  <!-- Sum Button -->
+  <button type="button" onclick="getSum()">Get sum</button>
+
+  <!-- Sum Output -->
+  <p id="sumOutput"></p>
+</section>
+
+<!-- Button for Day -->
+<button type="button" onclick="showDay()">Click me to display the day!</button>
+
+<script>
+function showDay() {
+  const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  const today = new Date();
+  const dayName = days[today.getDay()];
+  document.getElementById("demo").innerHTML = "Today is a " + dayName + "!";
+}
+
+function getSum() {
+  const n1 = parseFloat(document.getElementById("num1").value);
+  const n2 = parseFloat(document.getElementById("num2").value);
+  const sum = n1 + n2;
+
+  document.getElementById("sumOutput").innerHTML =
+    "The sum of " + n1 + " and " + n2 + " is " + sum + ".";
+}
+</script>
+
+</body>
+</html>

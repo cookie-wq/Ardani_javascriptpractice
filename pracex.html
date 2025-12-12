@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Highlight Example</title>
+    <style>
+        header, footer {
+            padding: 20px;
+            text-align: center;
+            background-color: lightgray;
+        }
+
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header id="pageHeader">
+    <h1>This is the Header</h1>
+</header>
+
+<section>
+    <p>Click a button to highlight parts of the page.</p>
+
+    <button onclick="highlightHeader()">Highlight header</button>
+    <button onclick="highlightFooter()">Highlight footer</button>
+    <button onclick="clearHighlight()">Clear highlight</button>
+</section>
+
+<footer id="pageFooter">
+    <p>This is the Footer</p>
+</footer>
+
+<script>
+    function highlightHeader() {
+        document.getElementById("pageHeader").style.backgroundColor = "pink";
+    }
+
+    function highlightFooter() {
+        document.getElementById("pageFooter").style.backgroundColor = "purple";
+    }
+
+    function clearHighlight() {
+        // Reset to original color
+        document.getElementById("pageHeader").style.backgroundColor = "lightgray";
+        document.getElementById("pageFooter").style.backgroundColor = "lightgray";
+    }
+</script>
+
+</body>
+</html>
